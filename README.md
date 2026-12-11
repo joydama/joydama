@@ -21,12 +21,12 @@
 
 I'm an Information Systems student at **Universitas Esa Unggul** who sits at the intersection of **business, data, and technology**. I don't just learn tools. I learn how to use them to solve real business problems.
 
-- 📊 **I make data understandable.** I build dashboards and reports in **Power BI** that turn numbers into decisions.
-- 🔄 **I connect the dots.** I work with **ETL (Pentaho)**, from extracting and transforming data to loading it into usable structures.
-- 🧩 **I map how work really happens.** I model business processes with **BPMN** and translate requirements into system designs.
-- 🏢 **I understand business systems.** I have hands-on exposure to **ERP with Odoo**.
-- 🤝 **I work well in teams.** Through academic group projects and my role in **HUMANIS**, I've built communication, collaboration, and leadership skills.
-- 🌱 **I learn fast and keep improving.** I actively explore new tools and apply them in practical projects.
+- **I make data understandable.** I build dashboards and reports in **Power BI** that turn numbers into decisions.
+- **I connect the dots.** I work with **ETL (Pentaho)**, from extracting and transforming data to loading it into usable structures.
+- **I map how work really happens.** I model business processes with **BPMN** and translate requirements into system designs.
+- **I understand business systems.** I have hands-on exposure to **ERP with Odoo**.
+- **I work well in teams.** Through academic group projects and my role in **HUMANIS**, I've built communication, collaboration, and leadership skills.
+- **I learn fast and keep improving.** I actively explore new tools and apply them in practical projects.
 
 ---
 
