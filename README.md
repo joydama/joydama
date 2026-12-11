@@ -132,18 +132,6 @@ I build my skills through academic assignments, practical projects, and organiza
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![Joy's GitHub Stats](https://github-readme-stats.vercel.app/api?username=joydama&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joydama&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
-
----
-
 ## 📬 Let's Connect
 
 <div align="center">
